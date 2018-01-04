@@ -56,5 +56,62 @@
 ![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/152651/7.PNG) 
 
 ### COMPONENTE 139435
+- Creare un esagono utilizzando le Standard Primitives 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/139435/1.PNG)
+
+- Inserire un loop per dividere a metà il solido 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/139435/2.PNG)
+
+- Cancellare una metà dell'esagono 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/139435/3.PNG)
+
+- Estrudere per tre volte la faccia rettangolare posteriore, selezionando la faccia e utilizzando il comando Extrude 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/139435/4.PNG)
+
+- Inserire dei loops vicini ai due bordi estremi del solido creato
+- Inserire due Swift Loops in posizione centrale per collegare tutti i segmenti orizzontali 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/139435/5.PNG)
+
+- Per realizzare il foro posteriore creare una sorta di griglia nel rettangolo centrale, formato con i due loops inseriti in precedenza, con il comando Tasselate o unendo i vertici del quadrato con le diagonali 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/139435/6.PNG)
+
+- Selezionare il vertice centrale e creare un piccolo ottagono con il comando Chamfer
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/139435/7.PNG)
+
+- Cancellare la parte che non ci interessa per ottenere un foro 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/139435/8.PNG)
+
+- Estrudere un grande rettangolo verticale selezionando la faccia inferiore di due dei tre rettangoli realizzati prima con il comando Extrude 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/139435/9.PNG) 
+
+- Creare sempre con l'uso dei loops il perimetro di due rettangoli verticali posizionati ai bordi di quello grande appena creato 
+- Cancellare i due rettangoli creati
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/139435/10.PNG)
+
+- Rimpicciolire la faccia inferiore del solido con il comando Scale, in modo da creare una superficie inclinata
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/139435/11.PNG)
+
+- Inserire degli Swift Loops vicino a tutti i bordi, in questo modo quando verrà applicato il Turbosmooth la forma rimarrà invariata 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/139435/12.PNG)
+
+- crare una fitta griglia di loops in modo da ottenere la parte zigrinata, alternando lo spostamento di vertici
+- inserire dei loops vicino a ogni segmento, in modo da non ottenere delle onde
+- disegnare la forma di un rettangolo con i loops nella parte inferiore della testina del componente
+- estrudere la faccia creata
+- selezionare i bordi inferiori e spostare l'oggetto in modo da riprodurre l'inclinazione creata in precedenza con l'altro elemento
+- ripetere l'operazione appena eseguita con un trapezio da posizionare sul rettangolo appena creato 
+- applicare il Turbosmooth 
 
 
