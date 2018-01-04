@@ -106,12 +106,37 @@
 
 ![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/139435/12.PNG)
 
-- crare una fitta griglia di loops in modo da ottenere la parte zigrinata, alternando lo spostamento di vertici
-- inserire dei loops vicino a ogni segmento, in modo da non ottenere delle onde
-- disegnare la forma di un rettangolo con i loops nella parte inferiore della testina del componente
-- estrudere la faccia creata
-- selezionare i bordi inferiori e spostare l'oggetto in modo da riprodurre l'inclinazione creata in precedenza con l'altro elemento
-- ripetere l'operazione appena eseguita con un trapezio da posizionare sul rettangolo appena creato 
-- applicare il Turbosmooth 
+- Crare una fitta griglia di loops per realizzare la parte zigrinata
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/139435/13.PNG)
+
+- Selezionare in modo alterno un vertice si e uno no, per infine spostarli con il comando Move, ottenendo in questo modo l'effetto a zig-zag
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/139435/14.PNG) 
+
+- Inserire dei loops vicino a ogni segmento e bordo, in modo da non ottenere delle onde con l'applicazione del Turbosmooth 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/139435/15.PNG)
+
+- Realizzare la forma di un rettangolo inserendo dei loops nella parte inferiore della testina del componente
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/139435/17.PNG)
+
+- Estrudere la faccia creata, selezionando la faccia e utilizzando il comando Extrude 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/139435/18.PNG)
+
+- Selezionare i bordi inferiori del rettangolo appena creato e spostarli con il comando Move, in modo da riprodurre l'inclinazione creata in precedenza con l'altro elemento
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/139435/19.PNG)
+
+- Ripetere l'operazione appena eseguita, utilizzando un altro solido da posizionare sul rettangolo inclinato 
+- Una volta terminati di posizionare gli elementi inclinati, selezionare i vertici interni (quelli che toccano il rettangolo inclinato) della griglia creata per la parte zigrinata e connetterli tra di loro, riproducendo il questo modo la griglia anche su i due elementi per mantenere una geometria pulita  
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/139435/21.PNG)
+
+- Applicare il Turbosmooth 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/139435/22.PNG)
 
 
