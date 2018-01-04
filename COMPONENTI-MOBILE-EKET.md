@@ -55,4 +55,6 @@
 
 ![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/152651/7.PNG) 
 
+### COMPONENTE 139435
+
 
