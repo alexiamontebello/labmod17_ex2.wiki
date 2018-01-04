@@ -24,3 +24,35 @@
 - Applicare il Turbosmooth 
 
 ![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/152650/5.PNG)
+
+### COMPONENTE 152651
+- Creare un ottagono utilizzando le Standard Primitives con uno spessore minimo 
+- Inserire quattro loops intermedi (che partono dal centro all'estremità della figura), in modo da creare 5 suddivisioni interne 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/152651/1.PNG)
+
+- Selezionare le facce al centro e cancellarle per ottenere un foro
+- Unire con il comando Bridge i bordi superiori con quelli inferiori del foro appena creato 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/152651/2.PNG)
+
+- Inserire degli Swift loops vicino alle quattro suddivisioni della figura create in precedenza, anche nelle facce interne del foro
+- Per creare la conca dell'oggetto selezionare i vertici che ci interessano e spostarli verso il basso per creare la curva dell'oggetto, si parte dai vertici al centro per poi aggiungere gli altri man mano 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/152651/3.PNG)
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/152651/4.PNG)
+
+- Per modellare le due rientranze ai lati bisogna creare un sorta di griglia utilizzando gli Swift Loops che partono dal foro e finiscono ai bordi dell'oggetto (assicurarsi che gli Swift Loops vengano inseriti anche nella faccia sotto dell'ottagono) 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/152651/5.PNG)
+
+- Una volta creata questa griglia che delimita le rientranze, cancellare le facce che ci interessano
+- Unire la parte inferiore e quella superiore dell'ottagono con il comando Bridge dopo aver cancellato le facce 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/152651/6.PNG)
+
+- Applicare il Turbosmooth
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/Componenti/152651/7.PNG) 
+
+
