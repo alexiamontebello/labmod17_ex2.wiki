@@ -1,10 +1,29 @@
-QUADRATI 35x35 (ELEMENTO SUPERIORE E INFERIORE)
-- Seguendo le misure fornite dal sito ikea, modelliamo in Box 35x17,5 (nella realtà il componente misura 35x35 ma utilizziamo la sua metà perchè l'elemento verrà specchiato simmetricamente) con spessore 1,5 utilizzando le Standard Primitives
-- Selezioniamo il bordo inferiore del lato più lungo e con il comado Move lo spostiamo di +/- 1,50008, per ottenere il taglio a 45°
-- Inserire nove loops lungo il lato maggiore e raggrupparli a tre a tre 
-- Succesivamente inserire altri tre loops nelle facce dello spessore, posizionati leggermente verso il basso, in questo modo i loops creati formeranno una griglia intersecandosi tra di loro 
+### QUADRATI 35x35 (ELEMENTO SUPERIORE E INFERIORE)
+- Seguendo le misure fornite dal sito Ikea, modelliamo un Box 35x17,5 (nella realtà il componente misura 35x35 ma utilizziamo la sua metà perché successivamente l'elemento verrà specchiato simmetricamente) con spessore 1,5 utilizzando le Standard Primitives
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/1.PNG)
+
+- Selezioniamo il bordo inferiore del lato più lungo del rettangolo e con il comando Move lo spostiamo per ottenere il taglio a 45°
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/2.PNG)
+
+- Inserire nove loops lungo il lato minore e raggrupparli a tre a tre 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/3.PNG)
+
+- Successivamente inserire altri tre loops lungo lo spessore della figura, posizionati leggermente verso il basso; in questo modo i loops creati formeranno una griglia intersecandosi tra di loro 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/4.PNG)
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/5.PNG)
+
 - Nel quadrato che si viene a creare con l'intersezione dei loops, tracciare le diagonali unendo i vertici oppure utilizzare i comando Tasselate 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/6.PNG)
+
 - Selezionare il vertice centrale e con il comando Chamfer creare un piccolo ottagono 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/7.PNG)
+
 - Estrudere la faccia ottagonale appena creata 
 - Selezioanre i bordi estremi della faccia ottagonale e rinpiccolirli con il comado Scale 
 - Ripetere l'estrusione delle facce e il rinpicciolimento dei bordi alle estremità per altre tre volte, in questo modo si può ottenere il giunto "ondulato" che unisce i vari componenti del mobile 
@@ -17,7 +36,7 @@ QUADRATI 35x35 (ELEMENTO SUPERIORE E INFERIORE)
 - Dopo aver unito automaticamente le parti muovendo il cursore di simmetria, realizzare un foro al centro del componente 
 - Applicare il Turbosmooth 
 
-RETTANGOLI 35x70 (ELEMENTI LATERALI) 
+### RETTANGOLI 35x70 (ELEMENTI LATERALI) 
 - Seguendo le misure fornite dal sito ikea, modelliamo in Box 35x35 (nella realtà il componente misura 35x70 ma utilizziamo la sua metà perchè l'elemento verrà specchiato simmetricamente) con spessore 1,5 utilizzando le Standard Primitives
 - Selezioniamo un bordo e con il comado Move lo spostiamo di +/- 1,50008, per ottenere il taglio a 45° 
 - Inserire dodici loops disposti in orizzontale, raggruppati a quattro a quattro 
