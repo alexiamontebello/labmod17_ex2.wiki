@@ -25,28 +25,86 @@
 ![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/7.PNG)
 
 - Estrudere la faccia ottagonale appena creata 
-- Selezioanre i bordi estremi della faccia ottagonale e rinpiccolirli con il comado Scale 
-- Ripetere l'estrusione delle facce e il rinpicciolimento dei bordi alle estremità per altre tre volte, in questo modo si può ottenere il giunto "ondulato" che unisce i vari componenti del mobile 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/8.PNG)
+
+- Selezionare i bordi estremi della faccia ottagonale e rimpiccolirli con il comando Scale 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/9.PNG)
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/10.PNG)
+
+- Ripetere l'estrusione delle facce e il rimpicciolimento dei bordi alle estremità per altre tre volte, in questo modo si ottiene il giunto "ondulato" che unisce i vari componenti del mobile 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/11.PNG)
+
 - Inserire degli Swift Loops vicino al bordo dell'elemento, in modo che rimanga piano e non si arrotondi con l'applicazione del Turbosmooth 
-- Per realizzare la scanalatura posizionata nella parte superiore inserire altri due loops vicino al giunto 
-- Selezionare le faccie che non ci interessano e cancellarle con il tasto Canc 
-- Dopo aver eseguito questo passagio utilizzare il comando Bridge per chiudere le faccie rimaste aperte 
-- Realizzare un foro nella parte superiore, con il metodo già spiegato prima 
-- Selezioanare la parte del mobile fin ora realizzata e con il comando Symmetry (Mirror) applicare una simmetria, in questo modo la parte fin ora realizzata verrà riprodotta in modo speculare, risparmiando tempo 
-- Dopo aver unito automaticamente le parti muovendo il cursore di simmetria, realizzare un foro al centro del componente 
+- Per realizzare la scanalatura posizionata nella parte superiore inserire altri due loops vicino al giunto
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/12.PNG) 
+
+- Selezionare le facce che non ci interessano e cancellarle con il tasto Canc
+- Dopo aver eseguito questo passaggio utilizzare il comando Bridge per chiudere le facce rimaste aperte 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/13.PNG) 
+
+- Realizzare un foro nella parte superiore, sopra la scanalatura appena realizzata. Creare una griglia con l'intersecarsi di sei loops e unire i vertici per creare delle diagonali; successivamente selezionare il vertice centrale e con il comando Chamfer realizzare un ottagono 
+ 
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/14.PNG)
+
+- Cancellare la faccia ottagonale con il comando Canc per realizzare il foro 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/15.PNG)
+
+- Selezionare tutta la parte del mobile fin ora realizzata e con il comando Symmetry (Mirror) applicare una simmetria, in questo modo la parte fin ora realizzata verrà riprodotta in modo speculare, risparmiando tempo 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/16.PNG)
+
+- Dopo aver unito automaticamente le parti muovendo il cursore di simmetria, realizzare un foro al centro del componente con il principio fin ora utilizzato 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/17.PNG)
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/18.PNG)
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/19.PNG)
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/20.PNG)
+
 - Applicare il Turbosmooth 
 
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/21.PNG)
+
 ### RETTANGOLI 35x70 (ELEMENTI LATERALI) 
-- Seguendo le misure fornite dal sito ikea, modelliamo in Box 35x35 (nella realtà il componente misura 35x70 ma utilizziamo la sua metà perchè l'elemento verrà specchiato simmetricamente) con spessore 1,5 utilizzando le Standard Primitives
-- Selezioniamo un bordo e con il comado Move lo spostiamo di +/- 1,50008, per ottenere il taglio a 45° 
+- Seguendo le misure fornite dal sito Ikea, modelliamo in Box 35x35 (nella realtà il componente misura 35x70 ma modelliamo solo la sua metà perchè successivamente l'elemento verrà specchiato simmetricamente) con spessore 1,5 utilizzando le Standard Primitives
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/22.PNG)
+
+- Selezioniamo un bordo e con il comando Move lo spostiamo per ottenere il taglio a 45° 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/23.PNG)
+
 - Inserire dodici loops disposti in orizzontale, raggruppati a quattro a quattro 
-- Succesivamente inserire altri tre loops nelle facce dello spessore, posizionati leggermente verso il basso, in questo modo i loops creati formeranno una griglia intersecandosi tra di loro 
-- Nei quadrati che si viengono a creare con l'intersezione dei loops, tracciare le diagonali unendo i vertici oppure utilizzare i comando Tasselate 
-- Selezionare il vertice centrale e con il comando Chamfer creare un ottagono grande e uno piccolo, dopodichè unire le due figure cancellando vertici non necessari alla composizione con il comado Remove 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/24.PNG)
+
+- Successivamente inserire altri tre loops nelle facce che rappresentano lo spessore del rettangolo, posizionati leggermente verso il basso, in questo modo i loops creati formeranno una griglia intersecandosi tra di loro 
+- Nei quadrati che si vengono a creare con l'intersezione dei loops, tracciare le diagonali unendo i vertici oppure utilizzare i comando Tasselate 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/25.PNG)
+
+- Selezionare il vertice centrale e con il comando Chamfer creare un ottagono grande e uno piccolo, in seguito unire le due figure cancellando vertici non necessari alla composizione con il comando Remove 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/26.PNG)
+
 - Selezionando i vertici, modellare la figura con la forma del foro, spostandoli con il comando Move 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/27.PNG)
+
 - Cancellare la faccia dei due ottagoni uniti per ottenere il buco 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/28.PNG)
+
 - Ripetere l'operazione per gli altri due fori 
-- Per realizzare la scanalatura posizionata nella parte superiore inserire altri due loops in orizzonatale vicino al foro, e un loop in verticale  
+- Per realizzare la scanalatura posizionata nella parte superiore, inserire altri due loops in orizzontale vicino al foro, e un loop in verticale  
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/29.PNG)
+
 - Selezionare le faccie che non ci interessano e cancellarle con il tasto Canc 
 - Dopo aver eseguito questo passagio utilizzare il comando Bridge per chiudere le faccie rimaste aperte 
 - Inserire degli Swift Loops vicino ai bordi dell'elemento, in modo che rimanga piano e non si arrotondi con l'applicazione del Turbosmooth 
