@@ -114,10 +114,31 @@
 ![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/31.PNG)
 
 - Inserire degli Swift Loops vicino ai bordi dell'elemento, in modo che rimanga piano e non si arrotondi con l'applicazione del Turbosmooth 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/32.PNG)
+
 - Realizzare i fori nella parte superiore, con il metodo già spiegato prima 
-- Selezioanare la parte del mobile fin ora realizzata e con il comando Symmetry (Mirror) applicare una simmetria, in questo modo la parte fin ora realizzata verrà riprodotta in modo speculare, risparmiando tempo 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/33.PNG)
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/34.PNG)
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/35.PNG)
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/36.PNG)
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/37.PNG)
+
+- Selezionare la parte del mobile fin ora realizzata e con il comando Symmetry (Mirror) applicare una simmetria, in questo modo la parte fin ora realizzata verrà riprodotta in modo speculare, risparmiando tempo 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/38.PNG)
+
 - Dopo aver unito automaticamente le parti muovendo il cursore di simmetria, realizzare i fori al centro del componente 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/39.PNG)
+
 - Applicare il Turbosmooth 
+
+
+
+
+
 
 
 
