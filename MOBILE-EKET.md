@@ -106,9 +106,19 @@
 ![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/29.PNG)
 
 - Selezionare le faccie che non ci interessano e cancellarle con il tasto Canc 
-- Dopo aver eseguito questo passagio utilizzare il comando Bridge per chiudere le faccie rimaste aperte 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/30.PNG)
+
+- Dopo aver eseguito questo passaggio utilizzare il comando Bridge per chiudere le facce rimaste aperte 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/31.PNG)
+
 - Inserire degli Swift Loops vicino ai bordi dell'elemento, in modo che rimanga piano e non si arrotondi con l'applicazione del Turbosmooth 
 - Realizzare i fori nella parte superiore, con il metodo già spiegato prima 
 - Selezioanare la parte del mobile fin ora realizzata e con il comando Symmetry (Mirror) applicare una simmetria, in questo modo la parte fin ora realizzata verrà riprodotta in modo speculare, risparmiando tempo 
 - Dopo aver unito automaticamente le parti muovendo il cursore di simmetria, realizzare i fori al centro del componente 
 - Applicare il Turbosmooth 
+
+
+
+
