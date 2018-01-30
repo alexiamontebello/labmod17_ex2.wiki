@@ -135,6 +135,54 @@
 
 - Applicare il Turbosmooth 
 
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/40.PNG)
+
+### SCHIENALE 
+- Per realizzare la parte dello schienale creare un Box 32x68 con spessore 0,5 (ampiezza approssimata delle scanalature) utilizzando le Standard Primitives
+
+### QUADRATO 32X32 (ELEMENTO CENTRALE)
+- Modelliamo un Box 16x32 (nella realtà il componente misura 32x32 ma utilizziamo la sua metà perchè l'elemento verrà specchiato simmetricamente) con spessore 1,5 utilizzando le Standard Primitives
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/41.PNG)
+
+- Inserire sei loops lungo il lato maggiore e raggrupparli a tre a tre, in corrispondenza più o meno dei fori realizzati al centro dei componenti laterali 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/42.PNG)
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/43.PNG)
+
+- Successivamente inserire altri tre loops nelle facce dello spessore, in questo modo i loops creati formeranno una griglia intersecandosi tra di loro 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/44.PNG)
+
+- Nel quadrato che si viene a creare con l'intersezione dei loops, tracciare le diagonali unendo i vertici oppure utilizzare i comando Tasselate 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/45.PNG)
+
+- Selezionare il vertice centrale e con il comando Chamfer creare un piccolo ottagono 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/46.PNG)
+
+- Estrudere la faccia ottagonale appena creata 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/47.PNG)
+
+- Selezionare i bordi estremi della faccia ottagonale e rimpiccolirli con il comando Scale 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/48.PNG)
+
+- Ripetere l'estrusione delle facce e il rimpicciolimento dei bordi alle estremità per altre tre volte, in questo modo si può ottenere il giunto "ondulato" che unisce i vari componenti del mobile 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/49.PNG)
+
+- Inserire degli Swift Loops vicino al bordo dell'elemento, in modo che rimanga piano e non si arrotondi con l'applicazione del Turbosmooth 
+- Selezionare la parte del mobile fin ora realizzata e con il comando Symmetry (Mirror) applicare una simmetria, in questo modo la parte fin ora realizzata verrà riprodotta in modo speculare, risparmiando tempo 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/50.PNG)
+
+- Dopo aver unito automaticamente le parti muovendo il cursore di simmetria, applicare il Turbosmooth 
+
+![](https://github.com/alexiamontebello/labmod17_ex2/blob/master/img/tutorial/51.PNG)
+
 
 
 
